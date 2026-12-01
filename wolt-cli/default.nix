@@ -6,16 +6,16 @@
 
 buildGoModule rec {
   pname = "wolt-cli";
-  version = "2.4.1";
+  version = "2.6.0";
 
   src = fetchFromGitHub {
     owner = "mekedron";
     repo = "wolt-cli";
     rev = "v${version}";
-    hash = "sha256-JrtdcJe63OQvuPG9pMv2uk7VS+8thK410V8nrZlg/HA=";
+    hash = "sha256-cdZd9Y3gGgsIvVQGeyBS5+y/bdO7ieeZtY/JXFNBFyo=";
   };
 
-  vendorHash = "sha256-7reCguzo+A8m9kPV9k1Qh1oqbaYUEzXwDzaOXfWtsT0=";
+  vendorHash = "sha256-5Nwu9B4KGYsJQc2lUM/3Bw0/KYn+v/SKMdO8Ecet1J8=";
 
   subPackages = [
     "cmd/wolt"
